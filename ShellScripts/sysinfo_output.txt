@@ -1,0 +1,13 @@
+==============================================
+Name: Shubh Yadav | Roll No: 2601730163
+Date: Wed Dec  2 15:04:17 UTC 2026
+==============================================
+CPU Model: Intel(R) Core(TM) i3-2328M CPU @ 2.20GHz
+CPU Cores: 4
+Total Memory: 4.7Gi | Used Memory: 472Mi
+Top 3 processes by CPU usage:
+  ps  (CPU: 100%)
+  /usr/lib/systemd/systemd  (CPU: 0.2%)
+  /usr/lib/systemd/systemd-resolved  (CPU: 0.0%)
+==============================================
+Report generated successfully.
